@@ -17,8 +17,8 @@ sudo mysql -u root -p
 CREATE DATABASE gestion_adresses;
 
 Étape 2.3 – Créer un utilisateur
-CREATE USER 'steven'@'localhost' IDENTIFIED BY 'Bazouz''gang';
-GRANT ALL PRIVILEGES ON gestion_adresses.* TO 'webuser'@'localhost';
+CREATE USER 'steven'@'localhost' IDENTIFIED BY 'Bazouzgang';
+GRANT ALL PRIVILEGES ON gestion_adresses.* TO 'steven'@'localhost';
 FLUSH PRIVILEGES;
 
 Étape 2.4 – Utiliser la base
