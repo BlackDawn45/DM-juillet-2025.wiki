@@ -16,8 +16,22 @@ sudo mysql -u root -p
 Étape 2.2 – Créer la base de données
 CREATE DATABASE gestion_adresses;
 
-
-CREATE USER 'webuser'@'localhost' IDENTIFIED BY 'MotDePasseFort';
+Étape 2.3 – Créer un utilisateur
+CREATE USER 'steven'@'localhost' IDENTIFIED BY 'Bazouz''gang';
 GRANT ALL PRIVILEGES ON gestion_adresses.* TO 'webuser'@'localhost';
 FLUSH PRIVILEGES;
+
+Étape 2.4 – Utiliser la base
+USE gestion_adresses;
+
+Étape 2.5 – Créer la table
+CREATE TABLE adresses_logiques (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  adresse_logique VARCHAR(20) NOT NULL,
+  adresse_physique VARCHAR(20) NOT NULL,
+  attribuee BOOLEAN NOT NULL,
+  date_attribution DATETIME
+);
+
+exit;
 
