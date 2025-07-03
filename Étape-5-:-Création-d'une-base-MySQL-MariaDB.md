@@ -12,3 +12,12 @@ date_attribution | DATETIME | Quand l’IP a été attribuée
 
 Étape 2.1 – Lancer MariaDB
 sudo mysql -u root -p
+
+Étape 2.2 – Créer la base de données
+CREATE DATABASE gestion_adresses;
+
+
+CREATE USER 'webuser'@'localhost' IDENTIFIED BY 'MotDePasseFort';
+GRANT ALL PRIVILEGES ON gestion_adresses.* TO 'webuser'@'localhost';
+FLUSH PRIVILEGES;
+
