@@ -12,7 +12,7 @@ Client windows : Windows 11
 
 VM | RAM | CPU | Stockage | Réseau
 -- | -- | -- | -- | --
-Ubuntu Server | 2 Go | 1 | 20 Go | 1ère carte en nat deuxieme en sous rsx qui distribue au vm 
+Ubuntu Server | 2 Go | 2 | 20 Go | 1ère carte en nat deuxieme en sous rsx qui distribue au vm 
 Ubuntu Desktop | 2 Go | 2 | 20 Go | Même réseau que le serveur
 Windows Client | 4 Go | 2 | 52 Go | Même réseau que le serveur
 
