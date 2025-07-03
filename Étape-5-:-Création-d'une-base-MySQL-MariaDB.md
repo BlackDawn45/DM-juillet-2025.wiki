@@ -8,3 +8,7 @@ attribuee | BOOLEAN | TRUE/FALSE → est-elle utilisée ?
 date_attribution | DATETIME | Quand l’IP a été attribuée
 
 </div></div>
+
+
+Étape 2.1 – Lancer MariaDB
+sudo mysql -u root -p
