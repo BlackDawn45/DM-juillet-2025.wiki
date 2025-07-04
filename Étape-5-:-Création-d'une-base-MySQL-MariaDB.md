@@ -35,3 +35,13 @@ CREATE TABLE adresses_logiques (
 
 exit;
 
+
+
+DROP USER IF EXISTS 'steven'@'localhost';
+
+CREATE USER 'steven'@'localhost' IDENTIFIED BY 'Bazouzgang';
+
+GRANT ALL PRIVILEGES ON gestion_adresses.* TO 'steven'@'localhost';
+
+FLUSH PRIVILEGES;
+
