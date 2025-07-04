@@ -14,5 +14,8 @@ Si une IP est déjà en base → on met à jour
 Sinon → on l’insère
 
 1.1 Modifier la structure de la table (clé unique)
-
 mysql -u steven -p -D gestion_adresses
+
+1.2 Pour qu'on ne stocke jamais 2 fois la même IP dans la base.
+ALTER TABLE adresses_logiques ADD UNIQUE(adresse_logique);
+
