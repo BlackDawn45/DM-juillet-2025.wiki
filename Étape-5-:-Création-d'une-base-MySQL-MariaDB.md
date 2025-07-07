@@ -45,3 +45,18 @@ GRANT ALL PRIVILEGES ON gestion_adresses.* TO 'steven'@'localhost';
 
 FLUSH PRIVILEGES;
 
+
+------------------------------------------------------------------------
+
+1. Connexion à la base de données
+mysql -u steven -p
+ 2. Afficher toutes les bases de données
+SHOW DATABASES;
+ 3. Sélectionner une base de données
+USE nom_de_la_base;
+ 4. Afficher les tables d’une base
+SHOW TABLES;
+5. Ajouter une donnée dans une table
+INSERT INTO nom_de_la_table (champ1, champ2) VALUES ('valeur1', 'valeur2');
+9. Supprimer une ligne
+DELETE FROM nom_de_la_table WHERE condition;
